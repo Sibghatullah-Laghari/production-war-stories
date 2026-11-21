@@ -15,7 +15,7 @@ All submissions **must** follow the templates in [`/templates`](./templates) —
 - **Anti-Pattern** → [`templates/anti-pattern-template.md`](./templates/anti-pattern-template.md)
 - **War Story** → [`templates/war-story-template.md`](./templates/war-story-template.md)
 
-Copy the template, fill in every section, and place the file in the correct category folder using the naming convention:
+Copy the template, fill in every section, and place the file in the correct category folder using the naming convention:-
 
 ```
 YYYY-MM-DD-a-short-kebab-case-title.md.
