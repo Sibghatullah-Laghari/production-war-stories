@@ -7,7 +7,7 @@
 ![GitHub issues](https://img.shields.io/github/issues/YOUR_USERNAME/production-war-stories)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YOUR_USERNAME/production-war-stories)
 
-A curated collection of production war stories, anti-patterns, and ninja tips — focused on **Java**, **databases**, and **backend engineering**. No theory-only fluff. Every entry comes from real incidents, real code reviews, and real 3 AM pages.
+A curated collection of production war stories, anti-patterns, and ninja tips — focused on **Java**, **databases**, and **backend engineering**. No theory-only fluff. Every entry comes from real incidents, real code reviews, and real 3 AM pages..
 
 ---
 
