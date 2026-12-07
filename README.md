@@ -11,7 +11,7 @@ A curated collection of production war stories, anti-patterns, and ninja tips �
 
 ---
 
-## 📖 How to Consume This Repo
+## 📖 How to Consume This Repo.
 
 Different readers, different doors. Pick yours:
 
