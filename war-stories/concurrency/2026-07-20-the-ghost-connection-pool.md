@@ -1,4 +1,4 @@
-# 2026-07-20 - The Ghost Connection Pool
+# 2026-07-20 - The Ghost Connection Pool:-
 
 > **Stack:** Java 21 | Spring Boot 3.2 | PostgreSQL 15 | HikariCP (default config)
 > **Outage Duration:** 47 minutes
