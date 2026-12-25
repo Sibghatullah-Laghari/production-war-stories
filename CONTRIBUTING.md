@@ -7,7 +7,7 @@ First off — thanks for sharing your scars. Every story here saves someone else
 ## 📏 The Golden Rules
 
 ### 1. One Tip Per PR
-Each pull request must contain **exactly one** anti-pattern, war story, or ninja tip. No bundling. Small, focused PRs get reviewed fast; kitchen-sink PRs get closed.
+Each pull request must contain **exactly one** anti-pattern, war story, or ninja tip. No bundling. Small, focused PRs get reviewed fast; kitchen-sink PRs get closed..
 
 ### 2. Use the Templates
 All submissions **must** follow the templates in [`/templates`](./templates) — no exceptions:-
