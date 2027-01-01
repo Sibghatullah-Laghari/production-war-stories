@@ -5,7 +5,7 @@
 
 ---
 
-## ❌ The Anti-Pattern
+## ❌ The Anti-Pattern:
 
 <!-- 2-3 sentences. What is this pattern, and why does it look deceptively reasonable at first glance? -->
 
