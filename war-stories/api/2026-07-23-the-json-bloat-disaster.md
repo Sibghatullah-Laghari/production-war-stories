@@ -2,7 +2,7 @@
 
 > **Stack:** Java 17 | Spring Boot 3 | Jackson | REST API | 1 GB heap
 > **Outage Duration:** 35 minutes
-> **Impact:** Memory spikes triggering stop-the-world Full GC pauses for ~20% of users; p99 latency ballooned from 120 ms to 9+ seconds
+> **Impact:** Memory spikes triggering stop-the-world Full GC pauses for ~20% of users; p99 latency ballooned from 120 ms to 9+ seconds.
 
 ---
 
